@@ -1,0 +1,12 @@
+{
+  "name": "my-first-project",
+  "version": "1.0.0",
+  "description": "Мій перший проєкт на Node.js",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "author": "Ярослав",
+  "license": "ISC",
+  "keywords": []
+}
